@@ -19,7 +19,7 @@ const frete = 20;
 let freteCobrado;
 let total;
 let conQtde;
-let produtoValido = false;
+
 
 if(produto === null){
     alert("Pedido do produto cancelado.");
@@ -27,21 +27,18 @@ if(produto === null){
 } else if(produto.trim() ===""){
     alert("Informe o qual produto você quer escolher.");
 
-} else if(produto.trim() === "1" || produto.trim() === "2"){
+} else if(produto.trim() === "1"){
+    produto = "Caderno";
+    precoUnitario = 25;
+    estoque = 20;
+    alert("Produto escolhido: " + produto);
+    alert("Preço: R$ " + precoUnitario);
+    alert("Estoque: " + estoque);
 
-    produtoValido = true;
-
-    if(produto.trim() === "1"){
-        produto = "Caderno";
-        precoUnitario = 25;
-        estoque = 20;
-
-    } else {
-        produto = "Mochila";
-        precoUnitario = 80;
-        estoque = 10;
-    }
-
+} else if(produto.trim() === "2"){
+    produto = "Mochila";
+    precoUnitario = 80;
+    estoque = 10;
     alert("Produto escolhido: " + produto);
     alert("Preço: R$ " + precoUnitario);
     alert("Estoque: " + estoque);
@@ -206,7 +203,7 @@ frete grátis na retirada ou quando o valor dos produtos após o desconto atingi
 utilizei ! para investir o resultado de uma condição, monstrando o contrário de quantidadeDisponivel
 
 7 - Organizei os blocos utilizando if, else if e else, verificando cada entrada antes de passar para a
-próxima etapa. Dessa forma, quando uma entrada é inválida, o programa apresenta uma mensagem e não permite continuar.
+próxima etapa. 
 
 8 - Usei let nas variáveis que precisam ter seus valores alterados durante a execução do programa
 
